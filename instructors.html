@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>专家讲师 - 职虎</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/instructors.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><a href="index.html" style="color: inherit; text-decoration: none;">职虎</a></h2>
+                <span>ZHI HU</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="courses.html">课程</a></li>
+                <li><a href="#instructors" class="active">讲师</a></li>
+                <li><a href="#enterprise">企业版</a></li>
+                <li><a href="#about">关于我们</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn-login">登录</button>
+                <button class="btn-signup">注册</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 讲师页面头部 -->
+    <section class="instructors-hero">
+        <div class="container">
+            <div class="instructors-header">
+                <h1>专家讲师团队</h1>
+                <p>向行业优秀的专家学习，掌握最前沿的知识与技能</p>
+                
+                <!-- 讲师统计 -->
+                <div class="instructor-stats">
+                    <div class="stat-item">
+                        <h3>1,000+</h3>
+                        <p>专业讲师</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>71,000+</h3>
+                        <p>入驻讲师</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>8年+</h3>
+                        <p>平均工作经验</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>4.8</h3>
+                        <p>平均评分</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 讲师搜索和筛选 -->
+    <section class="instructors-search">
+        <div class="container">
+            <div class="search-controls">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="instructorSearch" placeholder="搜索讲师姓名或专业领域...">
+                </div>
+                <div class="filter-dropdown">
+                    <select id="expertiseFilter" class="expertise-select">
+                        <option value="">全部专业领域</option>
+                        <option value="ai">人工智能/AIGC</option>
+                        <option value="pm">产品管理</option>
+                        <option value="marketing">数字化营销</option>
+                        <option value="data">数据分析</option>
+                        <option value="design">设计体验</option>
+                        <option value="dev">技术开发</option>
+                        <option value="management">企业管理</option>
+                        <option value="operation">运营增长</option>
+                    </select>
+                </div>
+                <button class="become-instructor-btn">成为讲师</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 精选讲师 -->
+    <section class="featured-instructors">
+        <div class="container">
+            <h2 class="section-title">明星讲师</h2>
+            <div class="featured-grid">
+                <div class="featured-instructor" data-expertise="ai">
+                    <div class="instructor-badge">
+                        <i class="fas fa-crown"></i>
+                        <span>明星讲师</span>
+                    </div>
+                    <div class="instructor-avatar">
+                        <img src="https://via.placeholder.com/150x150/FDB813/FFFFFF?text=郭杉" alt="郭杉">
+                    </div>
+                    <div class="instructor-info">
+                        <h3>郭杉</h3>
+                        <p class="instructor-title">AI应用专家</p>
+                        <p class="instructor-company">前百度AI架构师</p>
+                        <div class="instructor-stats">
+                            <span><i class="fas fa-graduation-cap"></i> 12门课程</span>
+                            <span><i class="fas fa-users"></i> 45,678学员</span>
+                            <span><i class="fas fa-star"></i> 4.9评分</span>
+                        </div>
+                        <div class="instructor-bio">
+                            专注于企业AI应用落地，拥有15年人工智能研发经验，曾主导多个大型AI项目...
+                        </div>
+                        <button class="view-profile-btn">查看详情</button>
+                    </div>
+                </div>
+
+                <div class="featured-instructor" data-expertise="pm">
+                    <div class="instructor-badge">
+                        <i class="fas fa-award"></i>
+                        <span>金牌讲师</span>
+                    </div>
+                    <div class="instructor-avatar">
+                        <img src="https://via.placeholder.com/150x150/FDB813/FFFFFF?text=杨一宸" alt="杨一宸">
+                    </div>
+                    <div class="instructor-info">
+                        <h3>杨一宸</h3>
+                        <p class="instructor-title">AI产品经理</p>
+                        <p class="instructor-company">字节跳动产品专家</p>
+                        <div class="instructor-stats">
+                            <span><i class="fas fa-graduation-cap"></i> 8门课程</span>
+                            <span><i class="fas fa-users"></i> 32,456学员</span>
+                            <span><i class="fas fa-star"></i> 4.8评分</span>
+                        </div>
+                        <div class="instructor-bio">
+                            资深AI产品经理，专注于AI产品设计与商业化，曾负责多款千万用户级AI产品...
+                        </div>
+                        <button class="view-profile-btn">查看详情</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 全部讲师列表 -->
+    <section class="all-instructors">
+        <div class="container">
+            <h2 class="section-title">全部讲师</h2>
+            <div class="instructors-grid">
+                <!-- 讲师卡片 1 -->
+                <div class="instructor-card" data-expertise="marketing">
+                    <div class="instructor-avatar">
+                        <img src="https://via.placeholder.com/120x120/FDB813/FFFFFF?text=乌素" alt="乌素">
+                        <div class="online-indicator"></div>
+                    </div>
+                    <div class="instructor-details">
+                        <h3>乌素</h3>
+                        <p class="instructor-title">新媒体营销专家</p>
+                        <p class="instructor-company">小红书商业化负责人</p>
+                        <div class="expertise-tags">
+                            <span class="tag">小红书运营</span>
+                            <span class="tag">内容营销</span>
+                            <span class="tag">品牌增长</span>
+                        </div>
+                        <div class="instructor-metrics">
+                            <div class="metric">
+                                <span class="metric-value">15</span>
+                                <span class="metric-label">课程</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">28.9K</span>
+                                <span class="metric-label">学员</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">4.9</span>
+                                <span class="metric-label">评分</span>
+                            </div>
+                        </div>
+                        <div class="instructor-actions">
+                            <button class="follow-btn">关注</button>
+                            <button class="view-courses-btn">查看课程</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 讲师卡片 2 -->
+                <div class="instructor-card" data-expertise="data">
+                    <div class="instructor-avatar">
+                        <img src="https://via.placeholder.com/120x120/FDB813/FFFFFF?text=徐尧" alt="徐尧">
+                        <div class="online-indicator"></div>
+                    </div>
+                    <div class="instructor-details">
+                        <h3>徐尧</h3>
+                        <p class="instructor-title">商业分析专家</p>
+                        <p class="instructor-company">美团商业分析总监</p>
+                        <div class="expertise-tags">
+                            <span class="tag">商业分析</span>
+                            <span class="tag">数据驱动</span>
+                            <span class="tag">增长策略</span>
+                        </div>
+                        <div class="instructor-metrics">
+                            <div class="metric">
+                                <span class="metric-value">9</span>
+                                <span class="metric-label">课程</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">35.2K</span>
+                                <span class="metric-label">学员</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">4.7</span>
+                                <span class="metric-label">评分</span>
+                            </div>
+                        </div>
+                        <div class="instructor-actions">
+                            <button class="follow-btn">关注</button>
+                            <button class="view-courses-btn">查看课程</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 讲师卡片 3 -->
+                <div class="instructor-card" data-expertise="operation">
+                    <div class="instructor-avatar">
+                        <img src="https://via.placeholder.com/120x120/FDB813/FFFFFF?text=黄有璨" alt="黄有璨">
+                        <div class="online-indicator offline"></div>
+                    </div>
+                    <div class="instructor-details">
+                        <h3>黄有璨</h3>
+                        <p class="instructor-title">运营增长专家</p>
+                        <p class="instructor-company">三节课联合创始人</p>
+                        <div class="expertise-tags">
+                            <span class="tag">互联网运营</span>
+                            <span class="tag">用户增长</span>
+                            <span class="tag">社群运营</span>
+                        </div>
+                        <div class="instructor-metrics">
+                            <div class="metric">
+                                <span class="metric-value">18</span>
+                                <span class="metric-label">课程</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">56.8K</span>
+                                <span class="metric-label">学员</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">4.9</span>
+                                <span class="metric-label">评分</span>
+                            </div>
+                        </div>
+                        <div class="instructor-actions">
+                            <button class="follow-btn following">已关注</button>
+                            <button class="view-courses-btn">查看课程</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 讲师卡片 4 -->
+                <div class="instructor-card" data-expertise="management">
+                    <div class="instructor-avatar">
+                        <img src="https://via.placeholder.com/120x120/FDB813/FFFFFF?text=崔璀" alt="崔璀">
+                        <div class="online-indicator"></div>
+                    </div>
+                    <div class="instructor-details">
+                        <h3>崔璀</h3>
+                        <p class="instructor-title">管理专家</p>
+                        <p class="instructor-company">知名管理咨询顾问</p>
+                        <div class="expertise-tags">
+                            <span class="tag">团队管理</span>
+                            <span class="tag">领导力</span>
+                            <span class="tag">组织发展</span>
+                        </div>
+                        <div class="instructor-metrics">
+                            <div class="metric">
+                                <span class="metric-value">12</span>
+                                <span class="metric-label">课程</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">22.3K</span>
+                                <span class="metric-label">学员</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">4.6</span>
+                                <span class="metric-label">评分</span>
+                            </div>
+                        </div>
+                        <div class="instructor-actions">
+                            <button class="follow-btn">关注</button>
+                            <button class="view-courses-btn">查看课程</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 讲师卡片 5 -->
+                <div class="instructor-card" data-expertise="design">
+                    <div class="instructor-avatar">
+                        <img src="https://via.placeholder.com/120x120/FDB813/FFFFFF?text=布棉" alt="布棉">
+                        <div class="online-indicator"></div>
+                    </div>
+                    <div class="instructor-details">
+                        <h3>布棉</h3>
+                        <p class="instructor-title">产品设计专家</p>
+                        <p class="instructor-company">前腾讯产品设计总监</p>
+                        <div class="expertise-tags">
+                            <span class="tag">产品设计</span>
+                            <span class="tag">用户体验</span>
+                            <span class="tag">交互设计</span>
+                        </div>
+                        <div class="instructor-metrics">
+                            <div class="metric">
+                                <span class="metric-value">14</span>
+                                <span class="metric-label">课程</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">41.5K</span>
+                                <span class="metric-label">学员</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">4.8</span>
+                                <span class="metric-label">评分</span>
+                            </div>
+                        </div>
+                        <div class="instructor-actions">
+                            <button class="follow-btn">关注</button>
+                            <button class="view-courses-btn">查看课程</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 讲师卡片 6 -->
+                <div class="instructor-card" data-expertise="dev">
+                    <div class="instructor-avatar">
+                        <img src="https://via.placeholder.com/120x120/FDB813/FFFFFF?text=王爽" alt="王爽">
+                        <div class="online-indicator"></div>
+                    </div>
+                    <div class="instructor-details">
+                        <h3>王爽</h3>
+                        <p class="instructor-title">AI开发专家</p>
+                        <p class="instructor-company">华为AI实验室技术专家</p>
+                        <div class="expertise-tags">
+                            <span class="tag">Coze开发</span>
+                            <span class="tag">AI智能体</span>
+                            <span class="tag">深度学习</span>
+                        </div>
+                        <div class="instructor-metrics">
+                            <div class="metric">
+                                <span class="metric-value">10</span>
+                                <span class="metric-label">课程</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">18.7K</span>
+                                <span class="metric-label">学员</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value">4.7</span>
+                                <span class="metric-label">评分</span>
+                            </div>
+                        </div>
+                        <div class="instructor-actions">
+                            <button class="follow-btn">关注</button>
+                            <button class="view-courses-btn">查看课程</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 加载更多 -->
+            <div class="load-more-container">
+                <button class="load-more-btn">加载更多讲师</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 成为讲师区域 -->
+    <section class="become-instructor">
+        <div class="container">
+            <div class="instructor-cta">
+                <div class="cta-content">
+                    <h2>成为职虎讲师</h2>
+                    <p>分享你的专业知识，影响百万学员，打造个人品牌IP</p>
+                    <ul class="benefits-list">
+                        <li><i class="fas fa-check-circle"></i> 丰厚的课程收入分成</li>
+                        <li><i class="fas fa-check-circle"></i> 专业的内容制作支持</li>
+                        <li><i class="fas fa-check-circle"></i> 庞大的学员基础</li>
+                        <li><i class="fas fa-check-circle"></i> 个人品牌提升</li>
+                    </ul>
+                    <div class="cta-buttons">
+                        <button class="btn-primary">立即申请</button>
+                        <button class="btn-secondary">了解更多</button>
+                    </div>
+                </div>
+                <div class="cta-image">
+                    <img src="https://via.placeholder.com/400x300/FDB813/FFFFFF?text=成为讲师" alt="成为讲师">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>职虎</h3>
+                    <p>中国领先的数字化人才战略服务商</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>产品服务</h4>
+                    <ul>
+                        <li><a href="#">企业版</a></li>
+                        <li><a href="#">个人版</a></li>
+                        <li><a href="#">课程开发</a></li>
+                        <li><a href="#">讲师合作</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>资源中心</h4>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">学习指南</a></li>
+                        <li><a href="#">企业案例</a></li>
+                        <li><a href="#">博客</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系我们</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 400-123-4567</li>
+                        <li><i class="fas fa-envelope"></i> contact@zhixuetang.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 北京市朝阳区天阶大厦</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 职虎. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 讲师详情模态框 -->
+    <div id="instructorModal" class="modal">
+        <div class="modal-content instructor-modal">
+            <span class="close-modal">&times;</span>
+            <div class="modal-instructor-profile">
+                <div class="profile-header">
+                    <img src="https://via.placeholder.com/150x150/FDB813/FFFFFF?text=讲师" alt="讲师" class="profile-avatar">
+                    <div class="profile-info">
+                        <h2 id="modalInstructorName">讲师姓名</h2>
+                        <p id="modalInstructorTitle">职位</p>
+                        <p id="modalInstructorCompany">公司</p>
+                        <div class="profile-stats">
+                            <span><i class="fas fa-graduation-cap"></i> <span id="modalCourseCount">0</span>门课程</span>
+                            <span><i class="fas fa-users"></i> <span id="modalStudentCount">0</span>学员</span>
+                            <span><i class="fas fa-star"></i> <span id="modalRating">0</span>评分</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="profile-bio">
+                    <h3>讲师简介</h3>
+                    <p id="modalInstructorBio">讲师详细介绍...</p>
+                </div>
+                <div class="profile-courses">
+                    <h3>主讲课程</h3>
+                    <div class="modal-courses-list" id="modalCoursesList">
+                        <!-- 课程列表将动态生成 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/instructors.js"></script>
+</body>
+</html>

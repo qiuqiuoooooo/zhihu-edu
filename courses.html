@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>发现课程 - 职虎</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/courses.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2><a href="index.html" style="color: inherit; text-decoration: none;">职虎</a></h2>
+                <span>ZHI HU</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="#courses" class="active">课程</a></li>
+                <li><a href="#instructors">讲师</a></li>
+                <li><a href="#enterprise">企业版</a></li>
+                <li><a href="#about">关于我们</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn-login">登录</button>
+                <button class="btn-signup">注册</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 课程页面头部 -->
+    <section class="courses-hero">
+        <div class="container">
+            <div class="courses-header">
+                <h1>发现课程</h1>
+                <p>探索6000+门优质课程，提升你的职业技能</p>
+                
+                <!-- 搜索栏 -->
+                <div class="search-container">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="courseSearch" placeholder="搜索课程、讲师或关键词...">
+                        <button class="search-btn">搜索</button>
+                    </div>
+                </div>
+
+                <!-- 快速筛选 -->
+                <div class="quick-filters">
+                    <span class="filter-label">热门搜索：</span>
+                    <div class="filter-tags">
+                        <span class="tag">AIGC</span>
+                        <span class="tag">产品经理</span>
+                        <span class="tag">数据分析</span>
+                        <span class="tag">AI产品经理</span>
+                        <span class="tag">小红书运营</span>
+                        <span class="tag">ChatGPT</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程内容区域 -->
+    <section class="courses-content">
+        <div class="container">
+            <div class="courses-layout">
+                <!-- 左侧筛选栏 -->
+                <aside class="filters-sidebar">
+                    <div class="filter-section">
+                        <h3>课程分类</h3>
+                        <ul class="filter-list">
+                            <li><input type="checkbox" id="cat-aigc" name="category" value="aigc"> <label for="cat-aigc">AIGC (126)</label></li>
+                            <li><input type="checkbox" id="cat-pm" name="category" value="pm"> <label for="cat-pm">产品经理 (89)</label></li>
+                            <li><input type="checkbox" id="cat-da" name="category" value="da"> <label for="cat-da">数据分析 (156)</label></li>
+                            <li><input type="checkbox" id="cat-dm" name="category" value="dm"> <label for="cat-dm">数字化营销 (98)</label></li>
+                            <li><input type="checkbox" id="cat-tob" name="category" value="tob"> <label for="cat-tob">ToB营销与增长 (67)</label></li>
+                            <li><input type="checkbox" id="cat-ds" name="category" value="ds"> <label for="cat-ds">数据科学 (112)</label></li>
+                            <li><input type="checkbox" id="cat-dt" name="category" value="dt"> <label for="cat-dt">数字化转型 (78)</label></li>
+                            <li><input type="checkbox" id="cat-nm" name="category" value="nm"> <label for="cat-nm">新媒体营销 (85)</label></li>
+                            <li><input type="checkbox" id="cat-ux" name="category" value="ux"> <label for="cat-ux">体验与设计 (93)</label></li>
+                            <li><input type="checkbox" id="cat-fd" name="category" value="fd"> <label for="cat-fd">前端开发 (134)</label></li>
+                            <li><input type="checkbox" id="cat-bd" name="category" value="bd"> <label for="cat-bd">后端开发 (112)</label></li>
+                            <li><input type="checkbox" id="cat-cc" name="category" value="cc"> <label for="cat-cc">云计算 (76)</label></li>
+                        </ul>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3>价格类型</h3>
+                        <ul class="filter-list">
+                            <li><input type="radio" id="price-all" name="price" value="all" checked> <label for="price-all">全部</label></li>
+                            <li><input type="radio" id="price-free" name="price" value="free"> <label for="price-free">免费</label></li>
+                            <li><input type="radio" id="price-member" name="price" value="member"> <label for="price-member">会员免费</label></li>
+                            <li><input type="radio" id="price-paid" name="price" value="paid"> <label for="price-paid">付费课程</label></li>
+                        </ul>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3>课程时长</h3>
+                        <ul class="filter-list">
+                            <li><input type="checkbox" id="dura-short" name="duration" value="short"> <label for="dura-short">0-2小时</label></li>
+                            <li><input type="checkbox" id="dura-medium" name="duration" value="medium"> <label for="dura-medium">2-6小时</label></li>
+                            <li><input type="checkbox" id="dura-long" name="duration" value="long"> <label for="dura-long">6小时以上</label></li>
+                        </ul>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3>难度等级</h3>
+                        <ul class="filter-list">
+                            <li><input type="checkbox" id="level-beginner" name="level" value="beginner"> <label for="level-beginner">初级</label></li>
+                            <li><input type="checkbox" id="level-intermediate" name="level" value="intermediate"> <label for="level-intermediate">中级</label></li>
+                            <li><input type="checkbox" id="level-advanced" name="level" value="advanced"> <label for="level-advanced">高级</label></li>
+                        </ul>
+                    </div>
+
+                    <button class="clear-filters-btn">清除筛选</button>
+                </aside>
+
+                <!-- 右侧课程列表 -->
+                <main class="courses-main">
+                    <!-- 排序和视图切换 -->
+                    <div class="courses-toolbar">
+                        <div class="results-info">
+                            <span>找到 <strong>1,234</strong> 门课程</span>
+                        </div>
+                        <div class="toolbar-actions">
+                            <select class="sort-select">
+                                <option value="relevant">最相关</option>
+                                <option value="popular">最受欢迎</option>
+                                <option value="newest">最新上线</option>
+                                <option value="rating">评分最高</option>
+                                <option value="price-low">价格从低到高</option>
+                                <option value="price-high">价格从高到低</option>
+                            </select>
+                            <div class="view-toggle">
+                                <button class="view-btn active" data-view="grid"><i class="fas fa-th-large"></i></button>
+                                <button class="view-btn" data-view="list"><i class="fas fa-list"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课程网格 -->
+                    <div class="courses-grid" id="coursesGrid">
+                        <!-- 课程卡片 1 -->
+                        <div class="course-card" data-category="aigc" data-price="member" data-duration="medium" data-level="intermediate">
+                            <div class="course-image">
+                                <img src="https://via.placeholder.com/300x180/FDB813/FFFFFF?text=AIGC实战" alt="豆包AI企业应用实战课">
+                                <span class="course-tag hot">热门</span>
+                                <div class="course-favorite">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="course-content">
+                                <h3 class="course-title">豆包AI企业应用实战课 2026版</h3>
+                                <p class="course-instructor">讲师：郭杉</p>
+                                <div class="course-meta">
+                                    <span class="lessons"><i class="fas fa-book-open"></i> 37节课</span>
+                                    <span class="duration"><i class="fas fa-clock"></i> 5小时56分钟</span>
+                                    <span class="level">中级</span>
+                                </div>
+                                <div class="course-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-score">4.8</span>
+                                    <span class="rating-count">(2,345)</span>
+                                </div>
+                                <div class="course-price">
+                                    <span class="member-free">会员免费</span>
+                                    <span class="original-price">¥119.9</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 课程卡片 2 -->
+                        <div class="course-card" data-category="nm" data-price="member" data-duration="short" data-level="beginner">
+                            <div class="course-image">
+                                <img src="https://via.placeholder.com/300x180/FDB813/FFFFFF?text=小红书" alt="小红书运营课程">
+                                <span class="course-tag new">新课</span>
+                                <div class="course-favorite">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="course-content">
+                                <h3 class="course-title">从零起步打造小红书：小红书冷启动SOP</h3>
+                                <p class="course-instructor">讲师：乌素</p>
+                                <div class="course-meta">
+                                    <span class="lessons"><i class="fas fa-book-open"></i> 25节课</span>
+                                    <span class="duration"><i class="fas fa-clock"></i> 2小时59分钟</span>
+                                    <span class="level">初级</span>
+                                </div>
+                                <div class="course-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-score">4.9</span>
+                                    <span class="rating-count">(1,892)</span>
+                                </div>
+                                <div class="course-price">
+                                    <span class="member-free">会员免费</span>
+                                    <span class="original-price">¥119.9</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 课程卡片 3 -->
+                        <div class="course-card" data-category="pm" data-price="member" data-duration="medium" data-level="intermediate">
+                            <div class="course-image">
+                                <img src="https://via.placeholder.com/300x180/FDB813/FFFFFF?text=AI产品经理" alt="AI产品经理课程">
+                                <span class="course-tag recommended">推荐</span>
+                                <div class="course-favorite">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="course-content">
+                                <h3 class="course-title">四步通关，转型AI产品经理</h3>
+                                <p class="course-instructor">讲师：杨一宸/Yichen</p>
+                                <div class="course-meta">
+                                    <span class="lessons"><i class="fas fa-book-open"></i> 20节课</span>
+                                    <span class="duration"><i class="fas fa-clock"></i> 4小时40分钟</span>
+                                    <span class="level">中级</span>
+                                </div>
+                                <div class="course-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <span class="rating-score">4.6</span>
+                                    <span class="rating-count">(987)</span>
+                                </div>
+                                <div class="course-price">
+                                    <span class="member-free">会员免费</span>
+                                    <span class="original-price">¥199.9</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 课程卡片 4 -->
+                        <div class="course-card" data-category="da" data-price="free" data-duration="long" data-level="intermediate">
+                            <div class="course-image">
+                                <img src="https://via.placeholder.com/300x180/FDB813/FFFFFF?text=商业分析" alt="互联网商业分析">
+                                <span class="course-tag free">限时免费</span>
+                                <div class="course-favorite">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="course-content">
+                                <h3 class="course-title">互联网商业分析</h3>
+                                <p class="course-instructor">讲师：徐尧</p>
+                                <div class="course-meta">
+                                    <span class="lessons"><i class="fas fa-book-open"></i> 109节课</span>
+                                    <span class="duration"><i class="fas fa-clock"></i> 16小时17分钟</span>
+                                    <span class="level">中级</span>
+                                </div>
+                                <div class="course-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-score">4.7</span>
+                                    <span class="rating-count">(3,456)</span>
+                                </div>
+                                <div class="course-price">
+                                    <span class="free">限时免费</span>
+                                    <span class="original-price">¥799.9</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 课程卡片 5 -->
+                        <div class="course-card" data-category="tob" data-price="free" data-duration="medium" data-level="beginner">
+                            <div class="course-image">
+                                <img src="https://via.placeholder.com/300x180/FDB813/FFFFFF?text=运营初阶" alt="运营初阶课">
+                                <span class="course-tag free">限时免费</span>
+                                <div class="course-favorite">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="course-content">
+                                <h3 class="course-title">运营初阶课</h3>
+                                <p class="course-instructor">讲师：黄有璨</p>
+                                <div class="course-meta">
+                                    <span class="lessons"><i class="fas fa-book-open"></i> 64节课</span>
+                                    <span class="duration"><i class="fas fa-clock"></i> 9小时51分钟</span>
+                                    <span class="level">初级</span>
+                                </div>
+                                <div class="course-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-score">4.9</span>
+                                    <span class="rating-count">(5,678)</span>
+                                </div>
+                                <div class="course-price">
+                                    <span class="free">限时免费</span>
+                                    <span class="original-price">¥199</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 课程卡片 6 -->
+                        <div class="course-card" data-category="management" data-price="member" data-duration="long" data-level="advanced">
+                            <div class="course-image">
+                                <img src="https://via.placeholder.com/300x180/FDB813/FFFFFF?text=管理精进" alt="年度管理精进课">
+                                <div class="course-favorite">
+                                    <i class="far fa-heart"></i>
+                                </div>
+                            </div>
+                            <div class="course-content">
+                                <h3 class="course-title">年度管理精进课：细读24本管理经典</h3>
+                                <p class="course-instructor">讲师：崔璀,席瑞,胡渐彪</p>
+                                <div class="course-meta">
+                                    <span class="lessons"><i class="fas fa-book-open"></i> 62节课</span>
+                                    <span class="duration"><i class="fas fa-clock"></i> 16小时3分钟</span>
+                                    <span class="level">高级</span>
+                                </div>
+                                <div class="course-rating">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <span class="rating-score">4.5</span>
+                                    <span class="rating-count">(1,234)</span>
+                                </div>
+                                <div class="course-price">
+                                    <span class="member-free">会员免费</span>
+                                    <span class="original-price">¥365</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 分页 -->
+                    <div class="pagination">
+                        <button class="page-btn prev" disabled><i class="fas fa-chevron-left"></i></button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <span class="page-dots">...</span>
+                        <button class="page-btn">42</button>
+                        <button class="page-btn next"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>职虎</h3>
+                    <p>中国领先的数字化人才战略服务商</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>产品服务</h4>
+                    <ul>
+                        <li><a href="#">企业版</a></li>
+                        <li><a href="#">个人版</a></li>
+                        <li><a href="#">课程开发</a></li>
+                        <li><a href="#">讲师合作</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>资源中心</h4>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">学习指南</a></li>
+                        <li><a href="#">企业案例</a></li>
+                        <li><a href="#">博客</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系我们</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> 400-123-4567</li>
+                        <li><i class="fas fa-envelope"></i> contact@zhixuetang.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 北京市朝阳区天阶大厦</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 职虎. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/courses.js"></script>
+</body>
+</html>
